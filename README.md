@@ -31,13 +31,14 @@ Este repositório entrega um script funcional que:
 - Conexão com a internet para ler arquivos via URL
 - Alternativamente, é possível usar arquivos CSV locais com pequena adaptação no código
 
-### Executando o projeto
-
-1. Abra o terminal no diretório do projeto:
+### ▶️ Como Executar
+1. Certifique-se de ter o Python 3.x instalado
+2. Clone o repositório:
    ```bash
-   cd "e:/Rafael/Curso SCTEC/Machine Learning/miniprojeto2"
+   git clone https://github.com/RSC-SC/ml_miniproj_olist.git
+   cd ml_miniproj_olist
    ```
-2. Execute o script principal:
+3. Execute o script principal:
    ```bash
    python main.py
    ```
@@ -46,12 +47,14 @@ Este repositório entrega um script funcional que:
 
 Se quiser rodar com os arquivos baixados localmente, altere `main.py` para utilizar a função `carregar_csv_local()` em vez de `carregar_csv_url()`.
 
-## Estrutura do projeto
-
-- `main.py` — ponto de entrada do pipeline
-- `funcoes.py` — funções de leitura, limpeza, conversão e relatório
-- `README.md` — documentação do projeto
-- `.gitignore` — ignora arquivos gerados automaticamente, como `__pycache__`
+## Estrutura do Projeto
+```
+ml_miniproj_olist/
+│
+├── funcoes.py      # Funções de leitura, limpeza, conversão e relatório
+├── main.py         # Ponto de entrada do pipeline
+└── README.md       # Documentação do projeto
+```
 
 ## Tecnologias aplicadas
 
@@ -95,4 +98,4 @@ Ao executar `python main.py`, o usuário verá um resumo com:
 
 ## Atualização
 
-- Versão final: 25 de maio de 2026
+- Versão final: 27 de maio de 2026
